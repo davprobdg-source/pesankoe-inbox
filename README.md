@@ -148,3 +148,4 @@ workers.dev sudah cukup.)
 - **Email non-UTF-8 langka** (mis. charset lama 8-bit) bisa ter-decode
   tidak sempurna di bagian teks; kode angka tetap terbaca karena angkanya
   ASCII.
+Workers Builds connected 2026-12-03.
