@@ -1,0 +1,3 @@
+# node_modules (tidak ada dependensi npm saat ini)
+node_modules/
+.wrangler/

@@ -1,0 +1,29 @@
+From: Muse <no-reply@anthropic.com>
+To: muse03@pesankoe.web.id
+Subject: Undangan bergabung ke Muse
+Date: Thu, 3 Dec 2026 06:10:00 +0000
+Message-ID: <ghi789@mail.anthropic.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY2"
+
+--BOUNDARY2
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Halo,
+
+Kode undangan Anda: MUSE-AB12-CD34
+Kode verifikasi sekali pakai: 123456
+
+Gunakan kode undangan di atas saat membuat akun Muse baru.
+
+Salam,
+Tim Muse
+
+--BOUNDARY2
+Content-Type: application/pdf; name="undangan.pdf"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="undangan.pdf"
+
+JVBERi0xLjQKJeLjz9MKMSAwIG9iago8PC9UeXBlIC9DYXRhbG9nPj4KZW5kb2JqCg==
+--BOUNDARY2--
