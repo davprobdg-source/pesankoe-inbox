@@ -8,8 +8,6 @@ keep_vars = true
 
 [[kv_namespaces]]
 binding = "INBOX_KV"
-# GANTI dengan ID namespace KV "pesankoe-inbox" dari dashboard Cloudflare
-# (Workers & Pages -> KV -> buat namespace -> salin ID-nya ke sini).
-# ID 32 karakter heksa di bawah ini hanya placeholder agar `wrangler deploy
-# --dry-run` bisa memvalidasi konfigurasi sebelum ID asli diisi.
-id = "00000000000000000000000000000000"
+# ID namespace KV "pesankoe-inbox" dari dashboard Cloudflare
+# (dibuat 3 Des 2026 via dashboard, diverifikasi di halaman detail namespace).
+id = "1fbb0c8ff20848aab93334a5f51c1013"
